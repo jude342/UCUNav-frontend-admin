@@ -83,4 +83,4 @@ Image upload accepts JPG, PNG, or WebP files up to 5 MB when the backend has Clo
 Do not commit .env.local, passwords, tokens, database credentials, or API keys. Admin privileges are controlled by the backend and cannot be granted through public registration.
 
 [Visit GitHub Backend](https://github.com/jude342/UCUNav-backend) <br>
-[Visit GitHub Backend](https://github.com/jude342/UCUNav-frontend-mobile)
+[Visit GitHub Mobile](https://github.com/jude342/UCUNav-frontend-mobile)
